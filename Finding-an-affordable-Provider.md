@@ -4,7 +4,7 @@ Milestone overview:
 
 Iriversland is not yet dockerized. It only uses yaml to deploy on AWS Elastic Beanstalk. 
 
-## 02 Figure out: How to setup GKE cluster
+## 02 Figure out: How to setup GKE cluster [w/ Terraform]
 
 Steps:
 - Setup a billing account
@@ -19,7 +19,7 @@ Steps:
 - Create a Dockerfile for it
 - Build and test dockerization
 
-## 04 Config K8 for Web App
+## 04 Config K8 for Web App [w/ Terraform]
 
 We will do Nginx + web app, w/ 3 nodes.
 
@@ -28,6 +28,6 @@ Steps:
 - Setup yaml for K8 to create pod for Nginx
 - Setup DNS for cluster nodes
 
-## 05 Figure out: How to use Docker in GKE
+## 05 Figure out: How to use Docker in GKE [w/ Terraform]
 
-## 06 Figure out: How to setup DNS to connect to applications in K8
+## 06 Figure out: How to setup DNS to connect to applications in K8 [w/ Terraform]
