@@ -29,6 +29,7 @@ Steps:
 - Setup yaml for K8 to create pod for web app
     - We shall not worry about static files serving cuz our Django will use AWS S3.
 - Setup yaml for K8 to create pod for Nginx
+    - Or [use Helm](https://www.bogotobogo.com/DevOps/Docker/Docker_Kubernetes_Nginx_Ingress_Controller_GCP_Kubernetes.php)? Then you won't need yaml.
 - Setup DNS for cluster nodes
 
 ## 05 Figure out: How to use Docker in GKE [w/ Terraform]
