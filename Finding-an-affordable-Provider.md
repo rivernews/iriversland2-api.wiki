@@ -13,7 +13,7 @@ Steps:
 - Create K8 Cluster, setup ingress (Firewall) rules
 - Configure Gcloud SDK cli tools, authentication (login), connect with Docker, hook up to GCR (Registry).
 - [Install Helm](https://www.agiliq.com/blog/2018/07/django-on-kubernetes/#setting-up-google-container-registry-using-docker) for package management in K8
-- Setup a service account dedicated for Terraform. [Setup roles](https://github.com/Praqma/terraform-google-gke#setup-your-google-cloud-sevice-account-key)
+- Setup a service account dedicated for Terraform. [Setup roles](https://github.com/Praqma/terraform-google-gke#setup-your-google-cloud-sevice-account-key).
 
 ## 03 Local build Web App & Test Dockerization
 
