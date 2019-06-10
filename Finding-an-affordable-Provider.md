@@ -7,7 +7,8 @@ Iriversland is not yet dockerized. It only uses yaml to deploy on AWS Elastic Be
 ## 02 Figure out: How to setup GKE cluster [w/ Terraform]
 
 Steps:
-- Setup a billing account
+- Create a project
+- [Enable billing](https://cloud.google.com/python/django/kubernetes-engine#creating_a_service_account)
 - Create K8 Cluster, setup ingress (Firewall) rules
 - Configure Gcloud SDK cli tools, authentication (login), connect with Docker, hook up to GCR (Registry).
 - [Install Helm](https://www.agiliq.com/blog/2018/07/django-on-kubernetes/#setting-up-google-container-registry-using-docker) for package management in K8
