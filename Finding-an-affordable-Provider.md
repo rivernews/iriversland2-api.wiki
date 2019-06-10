@@ -8,7 +8,7 @@ Iriversland is not yet dockerized. It only uses yaml to deploy on AWS Elastic Be
 
 Steps:
 - Setup a billing account
-- ?: Setup a service account dedicated for Terraform.
+- 🔰?: Setup a service account dedicated for Terraform.
 - Create K8 Cluster, setup ingress (Firewall) rules
 - Configure Gcloud SDK cli tools, authentication (login), connect with Docker, hook up to GCR (Registry).
 
@@ -30,4 +30,8 @@ Steps:
 
 ## 05 Figure out: How to use Docker in GKE [w/ Terraform]
 
+🔰
+
 ## 06 Figure out: How to setup DNS to connect to applications in K8 [w/ Terraform]
+
+🔰
