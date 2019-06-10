@@ -25,7 +25,9 @@ Steps:
 We will do Nginx + web app, w/ 3 nodes.
 
 Steps:
+- Create namespaces for each app (nginx & django)
 - Setup yaml for K8 to create pod for web app
+    - We shall not worry about static files serving cuz our Django will use AWS S3.
 - Setup yaml for K8 to create pod for Nginx
 - Setup DNS for cluster nodes
 
