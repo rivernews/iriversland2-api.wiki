@@ -4,7 +4,7 @@
 
 ## Modern DevOps
 
-- Secure a free DB on Heroku
+- Secure a free DB on Heroku ([Issue](https://github.com/rivernews/iriversland2-public/issues/4))
     - From a DB GUI client, connect to the existing Iriversland2's DB on heroku.
 - Dockerize Django and test in local ([Issue #3](https://github.com/rivernews/iriversland2-public/issues/3))
 - ~~Dockerize and test (deploy) in production server (heroku)~~
