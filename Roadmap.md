@@ -10,7 +10,7 @@
         - [ ] ~~Dealing with [Heroku non-permanent database credentials]~~(https://stackoverflow.com/questions/48124519/heroku-permanent-database-credentials)
     - [x] Have Django create schema & table in heroku db
     - [x] Dump data in AWS RDS to Heroku's DB.
-- **Goal: Deploy iriversland2 on GCP**
+- **🔥🔥🔥 Goal: Deploy iriversland2 on GCP**
     - **Point Django's DB to Heroku DB.**
 - Next: Appl Tracky. Deploy on GCP w/ DB point to Heroku DB.
 
