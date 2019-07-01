@@ -12,7 +12,8 @@
     - [x] Dump data in AWS RDS to Heroku's DB.
 - ** Goal: Deploy iriversland2 on GCP**
     - [x] **Point Django's DB to Heroku DB.**
-    - [ ] Angular-cli seems broken. Run `ng` and look at the error message.
+    - [x] Angular-cli seems broken. Run `ng` and look at the error message.
+        - Solved by uninstall and re-install `node-sass` package.
     - [ ] 🔥🔥🔥 Continue working on GCP & K8s.
 - Next: Appl Tracky. Deploy on GCP w/ DB point to Heroku DB.
 
