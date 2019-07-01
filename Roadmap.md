@@ -4,13 +4,13 @@
 
 ## Modern DevOps
 
-- Dockerize Django and test in local ([Issue #3](https://github.com/rivernews/iriversland2-public/issues/3))
-- Secure a free DB on Heroku ([Issue](https://github.com/rivernews/iriversland2-public/issues/4))
+- [ ] Dockerize Django and test in local ([Issue #3](https://github.com/rivernews/iriversland2-public/issues/3))
+- [ ] Secure a free DB on Heroku ([Issue](https://github.com/rivernews/iriversland2-public/issues/4))
     - Deploy docker to Heroku: Dockerize and test (deploy) in production server (heroku)
-        - Dealing with [Heroku non-permanent database credentials](https://stackoverflow.com/questions/48124519/heroku-permanent-database-credentials)
-    - Have Django create schema & table in heroku db
-    - From a DB GUI client, connect to the existing Iriversland2's DB on heroku.
-    - Dump data in AWS RDS to Heroku's DB.
+        - [ ] Dealing with [Heroku non-permanent database credentials](https://stackoverflow.com/questions/48124519/heroku-permanent-database-credentials)
+    - [ ] Have Django create schema & table in heroku db
+    - [ ] From a DB GUI client, connect to the existing Iriversland2's DB on heroku.
+    - [ ] Dump data in AWS RDS to Heroku's DB.
 - **Goal: Deploy iriversland2 on GCP**
     - **Point Django's DB to Heroku DB.**
 - Next: Appl Tracky. Deploy on GCP w/ DB point to Heroku DB.
