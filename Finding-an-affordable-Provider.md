@@ -4,6 +4,11 @@ Milestone overview:
 
 Iriversland is not yet dockerized. It only uses yaml to deploy on AWS Elastic Beanstalk. ([Issue](https://github.com/rivernews/iriversland2-public/issues/3))
 
+Steps:
+- Have the web app ready it can run locally before dockerization
+- Create a Dockerfile for it
+- Build and test dockerization
+
 ## 02 (🌧) Figure out: How to setup GKE cluster [w/ Terraform]
 
 Steps:
@@ -15,14 +20,7 @@ Steps:
 - [Install Helm](https://www.agiliq.com/blog/2018/07/django-on-kubernetes/#setting-up-google-container-registry-using-docker) for package management in K8
 - Setup a service account dedicated for Terraform. [Setup roles](https://github.com/Praqma/terraform-google-gke#setup-your-google-cloud-sevice-account-key).
 
-## 03 (✅) Local build Web App & Test Dockerization
-
-Steps:
-- Have the web app ready
-- Create a Dockerfile for it
-- Build and test dockerization
-
-## 04 (🌧) Config K8 for Web App [w/ Terraform]
+## 03 (🌧) Config K8 for Web App [w/ Terraform]
 
 We will do Nginx + web app, w/ 3 nodes.
 
@@ -33,10 +31,10 @@ Steps:
 - Setup yaml for K8 to create pod for Nginx
     - Or [use Helm](https://www.bogotobogo.com/DevOps/Docker/Docker_Kubernetes_Nginx_Ingress_Controller_GCP_Kubernetes.php)? Then you won't need yaml.
 
-## 05 (🌧) Deploy dockerized app on K8
+## 04 (🌧) Deploy dockerized app on K8
 
 - 🔰Push local docker containers to K8 (as pods?)
 
-## 06 (🌧) Access by domain name
+## 05 (🌧) Access by domain name
 
 - 🔰Setup DNS for cluster nodes
