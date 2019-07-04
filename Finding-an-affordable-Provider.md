@@ -31,7 +31,7 @@ Steps:
 - Setup yaml for K8 to create pod for Nginx
     - Or [use Helm](https://www.bogotobogo.com/DevOps/Docker/Docker_Kubernetes_Nginx_Ingress_Controller_GCP_Kubernetes.php)? Then you won't need yaml.
 
-## 04 (🌧) Deploy dockerized app on K8
+## 04 (🌧) Deploy on K8
 
 - 🔰Push local docker containers to K8 (as pods?)
 
