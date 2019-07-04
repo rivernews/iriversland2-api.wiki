@@ -5,9 +5,12 @@ Milestone overview:
 Iriversland is not yet dockerized. It only uses yaml to deploy on AWS Elastic Beanstalk. ([Issue](https://github.com/rivernews/iriversland2-public/issues/3))
 
 Steps:
-- Have the web app ready it can run locally before dockerization
-- Create a Dockerfile for it
-- Build and test dockerization
+- [x] Have the web app ready it can run locally before dockerization
+- [x] Create a Dockerfile for it
+- [x] Build and test dockerization
+
+Extra
+- [ ] You can also use [GCP's cloud build](https://cloud.google.com/kubernetes-engine/docs/quickstarts/deploying-a-language-specific-app#containerizing_an_app). It uses the Dockerfile to build image and store on GCP's container registry.
 
 ## 02 (🌧) Figure out: How to create GKE cluster [w/ Terraform]
 
