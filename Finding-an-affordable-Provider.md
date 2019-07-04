@@ -14,6 +14,13 @@ Extra
 
 ## 02 (🌧) Figure out: How to create GKE cluster [w/ Terraform]
 
+Our tech stack: Django + Nginx + GKE|Kubernetes + Terraform
+
+| Content | Links | May be Useful | Stack |
+| --- | --- | --- | --- |
+| CL instructions (copy & paste) | [GCP official: Running Django on Google Kubernetes Engine](https://cloud.google.com/python/django/kubernetes-engine#creating_a_service_account) | Know the "essential parts", procedure, orderings. | Django, GKE |
+| CL instructions | [DOCKER & KUBERNETES : NGINX INGRESS CONTROLLER ON GCP KUBERNETES](https://www.bogotobogo.com/DevOps/Docker/Docker_Kubernetes_Nginx_Ingress_Controller_GCP_Kubernetes.php) | Nginx's role, setup on GKE | Django, Nginx, GKE |
+
 Steps:
 - Create a project
 - [Enable billing](https://cloud.google.com/python/django/kubernetes-engine#creating_a_service_account)
