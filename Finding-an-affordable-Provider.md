@@ -2,7 +2,7 @@ Milestone overview:
 
 ## 01 (💻) Test local dockerization
 
-Iriversland is not yet dockerized. It only uses yaml to deploy on AWS Elastic Beanstalk. 
+Iriversland is not yet dockerized. It only uses yaml to deploy on AWS Elastic Beanstalk. ([Issue](https://github.com/rivernews/iriversland2-public/issues/3))
 
 ## 02 (🌧) Figure out: How to setup GKE cluster [w/ Terraform]
 
