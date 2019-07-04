@@ -9,7 +9,7 @@ Steps:
 - Create a Dockerfile for it
 - Build and test dockerization
 
-## 02 (🌧) Figure out: How to setup GKE cluster [w/ Terraform]
+## 02 (🌧) Figure out: How to create GKE cluster [w/ Terraform]
 
 Steps:
 - Create a project
@@ -20,7 +20,7 @@ Steps:
 - [Install Helm](https://www.agiliq.com/blog/2018/07/django-on-kubernetes/#setting-up-google-container-registry-using-docker) for package management in K8
 - Setup a service account dedicated for Terraform. [Setup roles](https://github.com/Praqma/terraform-google-gke#setup-your-google-cloud-sevice-account-key).
 
-## 03 (🌧) Create cluster & Config K8 for Web App [w/ Terraform]
+## 03 (🌧) Config K8 for Web App [w/ Terraform]
 
 We will do Nginx + web app, w/ 3 nodes.
 
