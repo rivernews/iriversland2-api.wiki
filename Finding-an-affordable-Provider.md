@@ -21,7 +21,7 @@ Our tech stack: Django + Nginx + GKE|Kubernetes + Terraform
 | CL instructions (copy & paste) | [GCP official: Running Django on Google Kubernetes Engine](https://cloud.google.com/python/django/kubernetes-engine#creating_a_service_account) | Know the "essential parts", procedure, orderings. | Django, GKE |
 | CL instructions | [DOCKER & KUBERNETES : NGINX INGRESS CONTROLLER ON GCP KUBERNETES](https://www.bogotobogo.com/DevOps/Docker/Docker_Kubernetes_Nginx_Ingress_Controller_GCP_Kubernetes.php) | Nginx's role, setup on GKE | Django, Nginx, GKE |
 | CL instructions | [Django Production Deployment on GCP with Kubernetes](https://www.agiliq.com/blog/2018/07/django-on-kubernetes/#setting-up-helm-package-manager)| Helm as a package manager in k8s | Django, GKE |
-| cL instructions | [Kubernetes: The Surprisingly Affordable Platform for Personal Projects](https://www.doxsey.net/blog/kubernetes--the-surprisingly-affordable-platform-for-personal-projects) | Affordable, from creating cluster on GKE, config K8 & GKE to deploy app on GKE | (Web app), Nginx, GKE |
+| cL instructions | [Kubernetes: The Surprisingly Affordable Platform for Personal Projects](https://www.doxsey.net/blog/kubernetes--the-surprisingly-affordable-platform-for-personal-projects) | Affordable, from creating cluster on GKE, config K8 & GKE to deploy app on GKE. No GCP load-balancing required. | (Web app), Nginx, GKE |
 
 Steps:
 - Create a project
