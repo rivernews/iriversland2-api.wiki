@@ -143,6 +143,8 @@ Further...
             - 🎉 Done: Ingress for redirecting to static asset service
             - Learn more about [nginx rewrite](https://kubernetes.github.io/ingress-nginx/examples/rewrite/).
 1. How to let our deployed site use `shaungc.com`?
+    1. Destroy
+    1. Build again in PANW
 1. ️➡️ (CI/CD) Configuring CircleCI
 1. ➡️ (K8) Update deployment on K8 cluster
 1. ➡️ Keep an eye on cert-manager thing
