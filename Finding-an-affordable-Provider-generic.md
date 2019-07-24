@@ -130,19 +130,22 @@ Further...
                     - Anything we missed?
                 - ❎ Let's try LB instead. It might cost money, but we are so frustrated that we can only try this.
         - ✅ Test if you can access by shaungc domain name! --> Yes.
-1. 🔥 Modify nginx conf, so that `/static/` can be redirected to s3 buckets.
+1. 🎉 Modify nginx conf, so that `/static/` can be redirected to s3 buckets.
     - Keywords: forward, rewrite, annotation
     - Ideas
         - Diff: volume mount, so conf can work? --> it uses k8 deamonset instead of helm...
         - "kubernetes_config_map": 
             - How to properly mount nginx.conf?
             - 🛑 How to connect configmap to ingress resource/controller? --> seems like this is not a common use together.
-        - 🔥 Try just annotation, do rewrite ..?
+        - 🎉 Try just annotation, do rewrite ..?
         - Use [Ingress + S3!](https://liet.me/2019/06/26/kubernetes-nginx-ingress-and-s3-bucket/).
-            - Done: static asset service
-            - TODO: Ingress for redirecting to static asset service
+            - 🎉 Done: static asset service
+            - 🎉 Done: Ingress for redirecting to static asset service
+            - Learn more about [nginx rewrite](https://kubernetes.github.io/ingress-nginx/examples/rewrite/).
+1. How to let our deployed site use `shaungc.com`?
 1. ️➡️ (CI/CD) Configuring CircleCI
 1. ➡️ (K8) Update deployment on K8 cluster
 1. ➡️ Keep an eye on cert-manager thing
+1. Secret management
 ---
 
