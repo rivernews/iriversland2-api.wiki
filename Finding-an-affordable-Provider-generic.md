@@ -132,6 +132,7 @@ Further...
         - ✅ Test if you can access by shaungc domain name! --> Yes.
 1. 🔥 Modify nginx conf, so that `/static/` can be redirected to s3 buckets.
     - Keywords: forward, rewrite, annotation
+    - Use [Ingress + S3!](https://liet.me/2019/06/26/kubernetes-nginx-ingress-and-s3-bucket/).
 1. ️➡️ (CI/CD) Configuring CircleCI
 1. ➡️ (K8) Update deployment on K8 cluster
 1. ➡️ Keep an eye on cert-manager thing
