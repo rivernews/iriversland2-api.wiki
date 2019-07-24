@@ -138,6 +138,7 @@ Further...
             - How to properly mount nginx.conf?
             - 🛑 How to connect configmap to ingress resource/controller? --> seems like this is not a common use together.
         - 🔥 Try just annotation, do rewrite ..?
+        - Use [Ingress + S3!](https://liet.me/2019/06/26/kubernetes-nginx-ingress-and-s3-bucket/).
 1. ️➡️ (CI/CD) Configuring CircleCI
 1. ➡️ (K8) Update deployment on K8 cluster
 1. ➡️ Keep an eye on cert-manager thing
