@@ -145,6 +145,7 @@ Further...
 1. How to let our deployed site use `shaungc.com`?
     1. Destroy
     1. Build again in PANW
+        - Got error on `kubernetes_namespace` and `"kubernetes_service_account" "tiller"`: `x509: certificate signed by unknown authority`.
 1. Separate terraform to a indpendent repo? To reflect its role, persistent across different app.
 1. ️➡️ (CI/CD) Configuring CircleCI
 1. ➡️ (K8) Update deployment on K8 cluster
