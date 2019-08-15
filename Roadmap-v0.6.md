@@ -1,0 +1,25 @@
+## Items
+
+Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/master/docs/progress.md) for the rest of the TODOs and visions, but we also summarized here:
+
+- Documentation publishment and technical write up
+- DevOps: migration from AWS to DigitalOcean
+  - At least maintain the features we had on AWS?
+    - https (look at cert management)
+    - https auto redirection
+    - (gzip compression)
+  - Enable Django production
+    - Disable DEBUG
+    - limit ALLOWED_HOST
+    - Other stuff in Django code settings, see TODO
+  - (optional) Minor tf k8 improvement
+    - When sending cred env var to k8 deployment, use k8 secret instead of env var
+  - (optional) Write our own `nginx.conf`. See [Stackoverflow](https://stackoverflow.com/a/12801120/9814131).
+- Start working on user-facing apps
+  - Can be iriversland
+  - Or can be appl-tracky (which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
+
+## Related repos, look at their issues page
+- 🔥🔥 `iriversland-public`: [opened issues](https://github.com/rivernews/iriversland2-public/issues)
+- 🔥 `terraform-provisioning`: [opened issues](https://github.com/rivernews/terraform-provisioning/issues)
+- `secret-management`: [opened issues](https://github.com/rivernews/secret-management/issues)
