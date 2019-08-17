@@ -2,7 +2,7 @@
 
 Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/master/docs/progress.md) for the rest of the TODOs and visions, but we also summarized here:
 
-- 🔥 Documentation publishment and technical write up
+- 🔥 Documentation publishment and technical write up | [edit](https://medium.com/p/d8b9d869ad3d/edit)
 - DevOps: migration from AWS to DigitalOcean
   - At least maintain the features we had on AWS?
     - 🔥 https (look at cert management)
