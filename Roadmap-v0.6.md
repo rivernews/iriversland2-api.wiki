@@ -15,7 +15,7 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
   - (optional) Minor tf k8 improvement
     - When sending cred env var to k8 deployment, use k8 secret instead of env var
   - (optional) 🕑 Write our own `nginx.conf`. See [Stackoverflow](https://stackoverflow.com/a/12801120/9814131).
-  - 🔥 Improve the way tls cert related resources is provisioned in tf to tolerate creation / destroy sync state.
+  - 🔥🔥 Improve the way tls cert related resources is provisioned in tf to tolerate creation / destroy sync state.
 - 🕑 Start working on user-facing apps
   - Can be iriversland
   - Or can be appl-tracky (which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
