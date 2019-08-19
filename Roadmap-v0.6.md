@@ -6,7 +6,7 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
 - DevOps: migration from AWS to DigitalOcean
   - At least maintain the features we had on AWS?
     - ✅ https (look at cert management)
-    - 🕑 https auto redirection --> seems like browsers are automatically doing this? Or is the ingress resources doing this? Not sure, but seems like it is redirecting now.
+    - ♻️ https auto redirection --> seems like browsers are automatically doing this? Or is the ingress resources doing this? Not sure, but seems like it is redirecting now.
     - (gzip compression)
   - Enable Django production
     - ✅ Disable DEBUG
