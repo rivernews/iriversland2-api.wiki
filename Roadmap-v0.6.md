@@ -20,6 +20,6 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
   - Or can be appl-tracky (which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
 
 ## Related repos, look at their issues page
-- 🔥🔥 `iriversland-public`: [opened issues](https://github.com/rivernews/iriversland2-public/issues)
+- 🔥🔥🔥 `iriversland-public`: [opened issues](https://github.com/rivernews/iriversland2-public/issues)
 - 🕑 `terraform-provisioning`: [opened issues](https://github.com/rivernews/terraform-provisioning/issues)
 - `secret-management`: [opened issues](https://github.com/rivernews/secret-management/issues)
