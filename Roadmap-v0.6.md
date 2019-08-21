@@ -26,6 +26,7 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
     - k8 CRD provider, Helm chart for cert issuer
 
 ## Related repos, look at their issues page
-- 🕑 `iriversland-public`: [opened issues](https://github.com/rivernews/iriversland2-public/issues)
+- 🕑 `iriversland-api`: [opened issues](https://github.com/rivernews/iriversland2-api/issues)
 - 🕑 `terraform-provisioning`: [opened issues](https://github.com/rivernews/terraform-provisioning/issues)
+- 🕑 `iriversland-spa`: [opened issues](https://github.com/rivernews/iriversland2-spa/issues)
 - `secret-management`: [opened issues](https://github.com/rivernews/secret-management/issues)
