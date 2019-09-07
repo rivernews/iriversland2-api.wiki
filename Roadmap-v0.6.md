@@ -20,6 +20,7 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
 - 🕑 Start working on user-facing apps
   - Can be iriversland
   - Or can be appl-tracky (which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
+  - Initiate new projects, react native multiple destinations searcher
 - Contribute to open-sourced projects
   - Vscode TF extension
   - TF (golang)
