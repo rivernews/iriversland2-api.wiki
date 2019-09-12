@@ -17,9 +17,11 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
   - (optional) ✅  Write our own `nginx.conf`. See [Stackoverflow](https://stackoverflow.com/a/12801120/9814131).
   - ✅ Improve the way tls cert related resources is provisioned in tf to tolerate creation / destroy sync state.
 - ♻️ Frontend issues - setup CI/CD, but not urgent.
-- 🕑 Start working on user-facing apps
+- Start working on user-facing apps
   - Can be iriversland
-  - ➡️ Or can be appl-tracky (which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
+  - ➡️ Or can be appl-tracky (✅ which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
+    - Add fields for custom input. Easiest - status update as text, complicate - com/application "note".
+    - Add tabbed UI 
   - Initiate new projects, react native multiple destinations searcher, see details in blog post: project incubator.
 - Contribute to open-sourced projects
   - Vscode TF extension
