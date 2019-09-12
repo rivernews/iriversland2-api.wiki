@@ -12,14 +12,14 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
     - ✅ Disable DEBUG
     - ✅ limit ALLOWED_HOST
     - ✅ Other stuff in Django code settings, see TODO
-  - (optional) Minor tf k8 improvement
-    - When sending cred env var to k8 deployment, use k8 secret instead of env var
-  - (optional) 🕑 Write our own `nginx.conf`. See [Stackoverflow](https://stackoverflow.com/a/12801120/9814131).
+  - ➡️ (optional) Minor tf k8 improvement (modularize microservice deployment)
+    - ✅ When sending cred env var to k8 deployment, use k8 secret instead of env var
+  - (optional) ✅  Write our own `nginx.conf`. See [Stackoverflow](https://stackoverflow.com/a/12801120/9814131).
   - ✅ Improve the way tls cert related resources is provisioned in tf to tolerate creation / destroy sync state.
-- Frontend issues - setup CI/CD, but not urgent.
+- ♻️ Frontend issues - setup CI/CD, but not urgent.
 - 🕑 Start working on user-facing apps
   - Can be iriversland
-  - Or can be appl-tracky (which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
+  - ➡️ Or can be appl-tracky (which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
   - Initiate new projects, react native multiple destinations searcher, see details in blog post: project incubator.
 - Contribute to open-sourced projects
   - Vscode TF extension
@@ -28,6 +28,9 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
 
 ## Related repos, look at their issues page
 - 🕑 `iriversland-api`: [opened issues](https://github.com/rivernews/iriversland2-api/issues)
-- 🕑 `terraform-provisioning`: [opened issues](https://github.com/rivernews/terraform-provisioning/issues)
+- 🕑 `iriversland-kubernetes`: [opened issues](https://github.com/rivernews/iriversland2-kubernetes/issues)
 - 🕑 `iriversland-spa`: [opened issues](https://github.com/rivernews/iriversland2-spa/issues)
 - `secret-management`: [opened issues](https://github.com/rivernews/secret-management/issues)
+- Projects
+  - `appl-tracky-spa`: [open issues](https://github.com/rivernews/appl-tracky-spa/issues)
+  - `appl-tracky-api`: [open issues](https://github.com/rivernews/appl-tracky-api/issues)
