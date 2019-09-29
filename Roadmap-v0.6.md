@@ -19,10 +19,11 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
 - ♻️ Frontend issues - setup CI/CD, but not urgent.
 - Start working on user-facing apps
   - Can be iriversland
+    - 🔥 Polish & update info. Can be switching back home highlight animation to fade in/out.
   - Or can be appl-tracky (✅ which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
-    - ➡️ Add fields for custom input. Easiest - status update as text, complicate - com/application "note".
+    - ✅ Add fields for custom input. Easiest - status update as text, complicate - com/application "note".
     - ➡️ Add tabbed UI 
-    - Polish the frontned
+    - ➡️ Polish the frontned
   - Initiate new projects, react native multiple destinations searcher, see details in blog post: project incubator.
 - Contribute to open-sourced projects
   - Vscode TF extension
