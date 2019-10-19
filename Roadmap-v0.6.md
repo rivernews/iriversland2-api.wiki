@@ -22,16 +22,16 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
     - 🔥 Polish & update info. Can be switching back home highlight animation to fade in/out.
   - Or can be appl-tracky (✅ which has another DevOps stack migration need to work on, but easier now, but may have to optimize iriverland's workflow first, especially terraform var management)
     - ✅ Add fields for custom input. Easiest - status update as text, complicate - com/application "note".
-    - ➡️ Add tabbed UI 
+    - 🔥 Add tabbed UI 
     - ➡️ Polish the frontned
-  - Initiate new projects, react native multiple destinations searcher, see details in blog post: project incubator.
+  - ➡️ Initiate new projects, react native multiple destinations searcher, see details in blog post: project incubator.
 - Contribute to open-sourced projects
   - Vscode TF extension
   - TF (golang)
     - k8 CRD provider, Helm chart for cert issuer
 - Next
-  - Learn a new backend language
-  - Try out the cloud compute power and insights from big data. Start by cloud crawler, elasticsearch, and much more.
+  - ➡️ Learn a new backend language
+  - ➡️ Try out the cloud compute power and insights from big data. Start by cloud crawler, elasticsearch, and much more.
 
 ## Related repos, look at their issues page
 - 🕑 `iriversland-api`: [opened issues](https://github.com/rivernews/iriversland2-api/issues)
