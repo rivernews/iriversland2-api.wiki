@@ -29,6 +29,9 @@ Mainly see [progress](https://github.com/rivernews/terraform-provisioning/blob/m
   - Vscode TF extension
   - TF (golang)
     - k8 CRD provider, Helm chart for cert issuer
+- Next
+  - Learn a new backend language
+  - Try out the cloud compute power and insights from big data. Start by cloud crawler, elasticsearch, and much more.
 
 ## Related repos, look at their issues page
 - 🕑 `iriversland-api`: [opened issues](https://github.com/rivernews/iriversland2-api/issues)
