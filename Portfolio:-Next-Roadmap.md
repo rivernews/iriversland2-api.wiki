@@ -9,5 +9,5 @@ Things to improve:
   - Tech stack
   - Notable features
   - Also: a nice photo, plus a small caption summarizing the app
-- Ideas about project: do something like "<<some famous app>>" clone, can quickly let others evaluate your skill.
+- Ideas about project: do something like "some famous app" clone (like facebook, instagram, trello, etc), can quickly let others evaluate your skill.
   - It might be boring as a side project, but it's good project for job search, especially showcasing your implementation skill. 
