@@ -1,4 +1,4 @@
-Review based on [Joshua's junior developer portfolio review](https://www.youtube.com/watch?v=06uXvfmyVI8).
+Review based on [Joshua's junior developer portfolio reviews](https://www.youtube.com/results?search_query=Jr.+Developer+Portfolios+).
 
 Things to improve:
 - Project important actions: (1) live website (2) github code base. These have to be at 1st level as a clickable button, can't be embed in case study text. Has to be on the card.
@@ -9,3 +9,5 @@ Things to improve:
   - Tech stack
   - Notable features
   - Also: a nice photo, plus a small caption summarizing the app
+- Ideas about project: do something like "<some famous app>" clone, can quickly let others evaluate your skill.
+  - It might be boring as a side project, but it's good project for job search, especially showcasing your implementation skill. 
