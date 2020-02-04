@@ -2,6 +2,7 @@
 
 Driven by passion:
 
-- Org review qualitative data project
+- [K8 modularize](https://github.com/rivernews/iriversland2-kubernetes/projects/1?add_cards_query=is%3Aopen)
+- [Org review qualitative data](https://github.com/rivernews/review-scraper-java-development-environment/projects/1?add_cards_query=is%3Aopen) project | [Slack Service](https://github.com/rivernews/slack-middleware-server/projects/2?add_cards_query=is%3Aopen)
 - Mobile app initiative: implement a customized "map app".
 - Appl tracky "unlock the autocomplete feature in elasticsearch".
