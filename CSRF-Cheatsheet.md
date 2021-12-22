@@ -1,0 +1,5 @@
+If you're using JWT, you don't need CSRF. To make POST work:
+- Django: make your view CSRF exempted. You may feel insecure about this, but rest assure as long as you're not using session auth for that endpoint, you're good. Even [Django Rest Framework disable CSRF](https://stackoverflow.com/questions/51931856/how-does-drf-turn-off-csrf-token-check-for-jwt-based-authentication) and only enforce it when auth backend is session. [There is a debate](https://stackoverflow.com/a/52507865/9814131) over JWT way or the session way which one is better.
+    - If you don't want to use `@csrf_exempt` decoration, you can also let your view inherit `APIView` offered by DRF. (`from rest_framework.views import APIView`), then implement your `def post(self, ...)` method.
+    - You do have to whitelist frontend domain name in `settings.py`, and install the `corsheaders` Django app and add it to the top of middleware list.
+- React: make sure you use `mode=cors`, `credentials=include`, then finally `headers.Authorization=JWT ${token}`. Then you can make your POST request! 
